@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+fieldset{
+    margin-left: 40%;
+    font-size: larger;
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: 10%;
+    border-radius: 5%;
+    box-shadow: 5px;
+    margin-bottom: 30%;
+    width: 500px;
+}
+p{
+    padding: 3px;
+    text-align: left;
+    margin-left: 18%;
+    margin-top: 3%;
+}
+button{
+    font-size: x-large;
+    margin-top: 15%;
+    border-radius: 5%;
+    width: 40%;
+    height: 50px;
+    margin-bottom: 15%;
+}
+input{
+    width: 62%;
+    height: 40px;
+    font-size: larger;
+    border-radius: 5%;
+}
+h1{
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.alerta{
+    text-decoration: brown;
+    text-align: center;
+
+}
